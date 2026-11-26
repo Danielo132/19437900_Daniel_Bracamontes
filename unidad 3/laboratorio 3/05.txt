@@ -1,0 +1,9 @@
+ id_evento |          momento           | usuario_sesion |   aplicacion    | operacion | id_cliente
+-----------+----------------------------+----------------+-----------------+-----------+-----------
+       105 | 2026-10-25 22:50:31.125+00 | app_ventas     | app-ventas-web | UPDATE    | 3
+       104 | 2026-10-25 22:48:17.992+00 | postgres       | psql           | UPDATE    | 5
+       103 | 2026-10-25 22:47:44.101+00 | app_ventas     | app-ventas-web | INSERT    | 8
+       102 | 2026-10-25 22:47:39.500+00 | app_ventas     | app-ventas-web | INSERT    | 7
+       101 | 2026-10-25 22:46:20.220+00 | postgres       | psql           | UPDATE    | 1
+
+(5 rows)

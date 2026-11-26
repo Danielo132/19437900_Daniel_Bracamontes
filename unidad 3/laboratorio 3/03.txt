@@ -1,0 +1,6 @@
+          tgname           | tgenabled |          tgrelid
+---------------------------+-----------+----------------------------
+ trg_auditoria_clientes    | O         | clientes
+ trg_actualiza_fecha       | O         | clientes
+
+(2 rows)
